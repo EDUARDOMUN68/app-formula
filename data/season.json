@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-05T02:29:21.430061+00:00",
+  "updatedAt": "2026-12-05T12:08:51.733570+00:00",
   "source": "https://www.formula1.com",
   "races": [
     {
@@ -28604,7 +28604,194 @@
           "name": "Libres 3",
           "start": "2026-12-05T10:30:00.000Z",
           "end": "2026-12-05T11:30:00.000Z",
-          "results": null,
+          "results": {
+            "headers": [
+              "Pos.",
+              "No.",
+              "Driver",
+              "Team",
+              "Time / Gap",
+              "Laps"
+            ],
+            "rows": [
+              [
+                "1",
+                "1",
+                "Lando Norris",
+                "McLaren",
+                "1:24.902",
+                "17"
+              ],
+              [
+                "2",
+                "63",
+                "George Russell",
+                "Mercedes",
+                "+0.160s",
+                "16"
+              ],
+              [
+                "3",
+                "81",
+                "Oscar Piastri",
+                "McLaren",
+                "+0.202s",
+                "16"
+              ],
+              [
+                "4",
+                "3",
+                "Max Verstappen",
+                "Red Bull Racing",
+                "+0.253s",
+                "14"
+              ],
+              [
+                "5",
+                "12",
+                "Kimi Antonelli",
+                "Mercedes",
+                "+0.394s",
+                "17"
+              ],
+              [
+                "6",
+                "6",
+                "Isack Hadjar",
+                "Red Bull Racing",
+                "+0.442s",
+                "14"
+              ],
+              [
+                "7",
+                "44",
+                "Lewis Hamilton",
+                "Ferrari",
+                "+0.463s",
+                "19"
+              ],
+              [
+                "8",
+                "16",
+                "Charles Leclerc",
+                "Ferrari",
+                "+0.570s",
+                "22"
+              ],
+              [
+                "9",
+                "41",
+                "Arvid Lindblad",
+                "Racing Bulls",
+                "+0.729s",
+                "14"
+              ],
+              [
+                "10",
+                "5",
+                "Gabriel Bortoleto",
+                "Audi",
+                "+0.844s",
+                "18"
+              ],
+              [
+                "11",
+                "30",
+                "Liam Lawson",
+                "Racing Bulls",
+                "+1.065s",
+                "22"
+              ],
+              [
+                "12",
+                "27",
+                "Nico Hulkenberg",
+                "Audi",
+                "+1.070s",
+                "20"
+              ],
+              [
+                "13",
+                "43",
+                "Franco Colapinto",
+                "Alpine",
+                "+1.492s",
+                "20"
+              ],
+              [
+                "14",
+                "87",
+                "Oliver Bearman",
+                "Haas F1 Team",
+                "+1.560s",
+                "18"
+              ],
+              [
+                "15",
+                "23",
+                "Alexander Albon",
+                "Williams",
+                "+1.817s",
+                "22"
+              ],
+              [
+                "16",
+                "55",
+                "Carlos Sainz",
+                "Williams",
+                "+1.959s",
+                "19"
+              ],
+              [
+                "17",
+                "51",
+                "Rafael Camara",
+                "Haas F1 Team",
+                "+2.005s",
+                "18"
+              ],
+              [
+                "18",
+                "10",
+                "Pierre Gasly",
+                "Alpine",
+                "+2.008s",
+                "20"
+              ],
+              [
+                "19",
+                "14",
+                "Fernando Alonso",
+                "Aston Martin",
+                "+2.182s",
+                "16"
+              ],
+              [
+                "20",
+                "18",
+                "Lance Stroll",
+                "Aston Martin",
+                "+2.457s",
+                "20"
+              ],
+              [
+                "21",
+                "77",
+                "Valtteri Bottas",
+                "Cadillac",
+                "+2.559s",
+                "16"
+              ],
+              [
+                "22",
+                "11",
+                "Sergio Perez",
+                "Cadillac",
+                "+2.622s",
+                "18"
+              ]
+            ]
+          },
           "source": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/3"
         },
         {
