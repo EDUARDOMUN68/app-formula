@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-05T12:08:51.733570+00:00",
+  "updatedAt": "2026-12-05T20:37:49.538497+00:00",
   "source": "https://www.formula1.com",
   "races": [
     {
@@ -28799,7 +28799,240 @@
           "name": "Clasificación",
           "start": "2026-12-05T14:00:00.000Z",
           "end": "2026-12-05T15:00:00.000Z",
-          "results": null,
+          "results": {
+            "headers": [
+              "Pos.",
+              "No.",
+              "Driver",
+              "Team",
+              "Q1",
+              "Q2",
+              "Q3",
+              "Laps"
+            ],
+            "rows": [
+              [
+                "1",
+                "6",
+                "Isack Hadjar",
+                "Red Bull Racing",
+                "1:24.544",
+                "1:24.110",
+                "1:23.956",
+                "15"
+              ],
+              [
+                "2",
+                "12",
+                "Kimi Antonelli",
+                "Mercedes",
+                "1:25.142",
+                "1:24.692",
+                "1:24.073",
+                "20"
+              ],
+              [
+                "3",
+                "63",
+                "George Russell",
+                "Mercedes",
+                "1:24.965",
+                "1:24.495",
+                "1:24.160",
+                "19"
+              ],
+              [
+                "4",
+                "3",
+                "Max Verstappen",
+                "Red Bull Racing",
+                "1:24.635",
+                "1:24.171",
+                "1:24.164",
+                "15"
+              ],
+              [
+                "5",
+                "81",
+                "Oscar Piastri",
+                "McLaren",
+                "1:25.028",
+                "1:24.360",
+                "1:24.222",
+                "17"
+              ],
+              [
+                "6",
+                "44",
+                "Lewis Hamilton",
+                "Ferrari",
+                "1:25.000",
+                "1:24.578",
+                "1:24.225",
+                "15"
+              ],
+              [
+                "7",
+                "1",
+                "Lando Norris",
+                "McLaren",
+                "1:25.303",
+                "1:24.534",
+                "1:24.309",
+                "20"
+              ],
+              [
+                "8",
+                "16",
+                "Charles Leclerc",
+                "Ferrari",
+                "1:24.980",
+                "1:24.648",
+                "1:24.390",
+                "18"
+              ],
+              [
+                "9",
+                "41",
+                "Arvid Lindblad",
+                "Racing Bulls",
+                "1:25.171",
+                "1:24.713",
+                "1:24.966",
+                "18"
+              ],
+              [
+                "10",
+                "30",
+                "Liam Lawson",
+                "Racing Bulls",
+                "1:25.375",
+                "1:25.053",
+                "1:25.219",
+                "17"
+              ],
+              [
+                "11",
+                "10",
+                "Pierre Gasly",
+                "Alpine",
+                "1:25.503",
+                "1:25.169",
+                "",
+                "14"
+              ],
+              [
+                "12",
+                "27",
+                "Nico Hulkenberg",
+                "Audi",
+                "1:25.414",
+                "1:25.210",
+                "",
+                "15"
+              ],
+              [
+                "13",
+                "43",
+                "Franco Colapinto",
+                "Alpine",
+                "1:25.738",
+                "1:25.320",
+                "",
+                "14"
+              ],
+              [
+                "14",
+                "87",
+                "Oliver Bearman",
+                "Haas F1 Team",
+                "1:25.602",
+                "1:25.548",
+                "",
+                "12"
+              ],
+              [
+                "15",
+                "55",
+                "Carlos Sainz",
+                "Williams",
+                "1:26.051",
+                "1:25.801",
+                "",
+                "15"
+              ],
+              [
+                "16",
+                "5",
+                "Gabriel Bortoleto",
+                "Audi",
+                "1:25.476",
+                "DNF",
+                "",
+                "8"
+              ],
+              [
+                "17",
+                "23",
+                "Alexander Albon",
+                "Williams",
+                "1:26.102",
+                "",
+                "",
+                "9"
+              ],
+              [
+                "18",
+                "51",
+                "Rafael Camara",
+                "Haas F1 Team",
+                "1:26.458",
+                "",
+                "",
+                "8"
+              ],
+              [
+                "19",
+                "14",
+                "Fernando Alonso",
+                "Aston Martin",
+                "1:26.513",
+                "",
+                "",
+                "9"
+              ],
+              [
+                "20",
+                "18",
+                "Lance Stroll",
+                "Aston Martin",
+                "1:26.810",
+                "",
+                "",
+                "9"
+              ],
+              [
+                "21",
+                "77",
+                "Valtteri Bottas",
+                "Cadillac",
+                "1:26.851",
+                "",
+                "",
+                "9"
+              ],
+              [
+                "22",
+                "11",
+                "Sergio Perez",
+                "Cadillac",
+                "1:26.994",
+                "",
+                "",
+                "9"
+              ]
+            ]
+          },
           "source": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/qualifying"
         },
         {
@@ -28809,7 +29042,177 @@
           "end": "2026-12-06T15:00:00.000Z",
           "results": null,
           "source": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result",
-          "grid": null,
+          "grid": {
+            "results": {
+              "headers": [
+                "Pos.",
+                "No.",
+                "Driver",
+                "Team",
+                "Time"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "6",
+                  "Isack Hadjar",
+                  "Red Bull Racing",
+                  "1:23.956"
+                ],
+                [
+                  "2",
+                  "12",
+                  "Kimi Antonelli",
+                  "Mercedes",
+                  "1:24.073"
+                ],
+                [
+                  "3",
+                  "63",
+                  "George Russell",
+                  "Mercedes",
+                  "1:24.160"
+                ],
+                [
+                  "4",
+                  "3",
+                  "Max Verstappen",
+                  "Red Bull Racing",
+                  "1:24.164"
+                ],
+                [
+                  "5",
+                  "81",
+                  "Oscar Piastri",
+                  "McLaren",
+                  "1:24.222"
+                ],
+                [
+                  "6",
+                  "44",
+                  "Lewis Hamilton",
+                  "Ferrari",
+                  "1:24.225"
+                ],
+                [
+                  "7",
+                  "1",
+                  "Lando Norris",
+                  "McLaren",
+                  "1:24.309"
+                ],
+                [
+                  "8",
+                  "16",
+                  "Charles Leclerc",
+                  "Ferrari",
+                  "1:24.390"
+                ],
+                [
+                  "9",
+                  "41",
+                  "Arvid Lindblad",
+                  "Racing Bulls",
+                  "1:24.966"
+                ],
+                [
+                  "10",
+                  "30",
+                  "Liam Lawson",
+                  "Racing Bulls",
+                  "1:25.219"
+                ],
+                [
+                  "11",
+                  "10",
+                  "Pierre Gasly",
+                  "Alpine",
+                  "1:25.169"
+                ],
+                [
+                  "12",
+                  "27",
+                  "Nico Hulkenberg",
+                  "Audi",
+                  "1:25.210"
+                ],
+                [
+                  "13",
+                  "43",
+                  "Franco Colapinto",
+                  "Alpine",
+                  "1:25.320"
+                ],
+                [
+                  "14",
+                  "87",
+                  "Oliver Bearman",
+                  "Haas F1 Team",
+                  "1:25.548"
+                ],
+                [
+                  "15",
+                  "55",
+                  "Carlos Sainz",
+                  "Williams",
+                  "1:25.801"
+                ],
+                [
+                  "16",
+                  "5",
+                  "Gabriel Bortoleto",
+                  "Audi",
+                  ""
+                ],
+                [
+                  "17",
+                  "23",
+                  "Alexander Albon",
+                  "Williams",
+                  "1:26.102"
+                ],
+                [
+                  "18",
+                  "51",
+                  "Rafael Camara",
+                  "Haas F1 Team",
+                  "1:26.458"
+                ],
+                [
+                  "19",
+                  "14",
+                  "Fernando Alonso",
+                  "Aston Martin",
+                  "1:26.513"
+                ],
+                [
+                  "20",
+                  "18",
+                  "Lance Stroll",
+                  "Aston Martin",
+                  "1:26.810"
+                ],
+                [
+                  "21",
+                  "77",
+                  "Valtteri Bottas",
+                  "Cadillac",
+                  "1:26.851"
+                ],
+                [
+                  "22",
+                  "11",
+                  "Sergio Perez",
+                  "Cadillac",
+                  "1:26.994"
+                ]
+              ]
+            },
+            "pitLaneNumbers": [],
+            "notes": "",
+            "schemaVersion": 2,
+            "source": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/starting-grid"
+          },
           "gridSource": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/starting-grid"
         }
       ],
